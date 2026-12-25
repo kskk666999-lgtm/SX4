@@ -1,0 +1,40 @@
+{
+  "basis": "dev",
+  "checkpoint_sha256": "bb56e1acf6d89d806388693c36e3993584e03f7e0fe32284f525990fb3780fd1",
+  "script_sha256": "611226840bdc4e44e60f85ba8327e228f7a294d76f09626c031b169ff790fb34",
+  "dev_sha256": "ee12964245718fbab4fbf8f9071e48543d64eae6db6a95d35ed848e8eb263e6d",
+  "base": {
+    "correct": 37,
+    "cut": 13,
+    "forced": 43,
+    "by_level": [
+      6,
+      6,
+      7,
+      9,
+      9
+    ],
+    "gained": 0,
+    "lost": 0
+  },
+  "results": {
+    "bb56e1acf6d89d806388693c36e3993584e03f7e0fe32284f525990fb3780fd1": {
+      "correct": 49,
+      "cut": 0,
+      "forced": 6,
+      "by_level": [
+        9,
+        10,
+        10,
+        10,
+        10
+      ],
+      "gained": 13,
+      "lost": 1
+    }
+  },
+  "dev_archives": [
+    "d8c923b087feae79ce6ee95c64028547ade53855ca033c589351cac3ac185dc9"
+  ],
+  "step": 32
+}
